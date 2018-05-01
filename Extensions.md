@@ -110,7 +110,88 @@ This page is a work in progress and incomplete; refer to the
 
 # HTML Extensions
 
-* **Table of contents** (`TOC`).
+*   **Table of contents** (`TOC`). Generates a table of contents as a `<nav>`
+    containing nested `<ul>`s. Each `<li>` contains an intra-page link to the
+    relevant header.
+
+        # Scope
+        # The Hugo process
+        ## Front matter
+        ### Site-wide config
+        ### TOML, YAML, or JSON?
+        ## Markdown rendering
+        # Layouts
+        ## The layout process
+        ### Lookup order
+        ## Dynamic templates; functions and variables
+        ### Building blocks
+        ### Partial templates
+        ## Data templates
+        # Deploying
+        # Why this guide
+        ## Use-case
+
+    would render a TOC of
+
+        <nav>
+        <ul>
+            <li><a href="#toc_0">Scope</a></li>
+            <li><a href="#toc_1">The Hugo process</a>
+                <ul>
+                    <li><a href="#toc_2">Front matter</a>
+                        <ul>
+                            <li><a href="#toc_3">Site-wide config</a></li>
+                            <li><a href="#toc_4">TOML, YAML, or JSON?</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#toc_5">Markdown rendering</a></li>
+                </ul>
+            </li>
+            <li><a href="#toc_6">Layouts</a>
+                <ul>
+                    <li><a href="#toc_7">The layout process</a>
+                        <ul>
+                            <li><a href="#toc_8">Lookup order</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#toc_9">Dynamic templates; functions and variables</a>
+                        <ul>
+                            <li><a href="#toc_10">Building blocks</a></li>
+                            <li><a href="#toc_11">Partial templates</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#toc_12">Data templates</a></li>
+                </ul>
+            </li>
+            <li><a href="#toc_13">Deploying</a></li>
+            <li><a href="#toc_14">Why this guide</a>
+                <ul>
+                    <li><a href="#toc_15">Use-case</a></li>
+                </ul>
+            </li>
+        </ul>
+        </nav>
+
+    (Indentation added for clarity.)
+
+    Which would render as (roughly)
+
+    * Scope
+    * The Hugo process
+      * Front matter
+        * Site-wide config
+        * TOML, YAML, or JSON?
+      * Markdown rendering
+    * Layouts
+      * The layout process
+        * Lookup order
+      * Dynamic templates; functions and variables
+        * Building blocks
+        * Partial templates
+      * Data templates
+    * Deploying
+    * Why this guide
+      * Use-case
 
 * **FootnoteReturnLinks** (`FootnoteReturnLinks`). Generate links at the end of
   footnotes to return to the source.
