@@ -18,8 +18,8 @@ generated with something like:
     blackfriday.WithRenderer(blackfriday.NewHTMLRenderer(
         blackfriday.HTMLRendererParameters{
             Flags: blackfriday.CommonHTMLFlags,
-        }
-    )
+        }))
+
 
 This page is a work in progress and incomplete; refer to the
 [documentation][consts] for more information.
